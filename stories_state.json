@@ -1,5 +1,5 @@
 {
- "last_sent": 98,
+ "last_sent": 99,
  "kurs_oxirgi": 49,
  "oxirgi_kechki": "yangilik",
  "sent": [
@@ -492,6 +492,11 @@
    "day": 98,
    "date": "2026-11-28 12:30",
    "message_id": 241
+  },
+  {
+   "day": 99,
+   "date": "2026-11-29 12:02",
+   "message_id": 244
   }
  ]
 }
