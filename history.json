@@ -1717,5 +1717,14 @@
     "tur": "stories",
     "slot": "ertalab",
     "day": 99
+  },
+  {
+    "date": "2026-11-29 23:04",
+    "topic": "Startap kursi · 50-dars · 📘 BIRINCHI BESH DAQIQA",
+    "title": "📘 BIRINCHI BESH DAQIQA",
+    "message_id": 245,
+    "tur": "kurs",
+    "slot": "kechqurun",
+    "dars": 50
   }
 ]
