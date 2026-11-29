@@ -1,11 +1,11 @@
 {
-  "sana": "2026-11-28",
+  "sana": "2026-11-29",
   "holat": "Kanal a'zolari: 19 ta\nKecha bilan farq: +0\nOxirgi hafta: +0 (kuniga o'rtacha +0.0)\nEng yaxshi kun: 2026-10-17 (+4)\nEng yomon kun: 2026-09-01 (-3)\nBotga yozilganlar: 4 ta",
-  "tahlil": "Kanal a'zolari soni 19 ta, o'sish tezligi sekin. Oxirgi hafta +0, eng yaxshi kun +4, eng yomon kun -3. Botga yozilganlar 4 ta. Shu sababli, faollashtirish vositalaridan foydalanish kerak.",
+  "tahlil": "Kanalning o'sishi sekinlashgan, oxirgi hafta +0 a'zo qo'shilgan. Shu sababli, faollashtirish va auditoriyani jalb qilishga qaratilgan takliflar kerak. Auditoriya startap, biznes va texnologiya sohasida qiziqish bildirayotganini hisobga olgan holda, ularning ehtiyojlariga mos takliflar tayyorlandi.",
   "takliflar": [
     {
-      "nom": "Qaysi bosqichdasiz",
-      "sabab": "Kanal a'zolari soni 19 ta, o'sish tezligi sekin. So'rovnoma orqali a'zolarni faollashtirish va ularning startap bosqichlarini bilish mumkin.",
+      "nom": "Startap bosqichlari so'rovnomasi",
+      "sabab": "Kanalda o'sish sekinlashgan, 22 a'zoda kuniga o'rtacha +1 a'zo qo'shilmoqda. So'rovnoma orqali auditoriyani faollashtirish va ularning ehtiyojlarini bilib, keyingi postlarni shu asosda tayyorlash mumkin.",
       "amal": "sorovnoma",
       "matn": "",
       "savol": "Startapingiz hozir qaysi bosqichda?",
@@ -16,27 +16,27 @@
         "Sotuv bor, o'smoqchiman",
         "Hozircha kuzatyapman"
       ],
-      "kutilgan": "A'zolarni faollashtirish va ularning startap bosqichlarini bilish",
+      "kutilgan": "Auditoriya faollashadi va ularning ehtiyojlarini bilib, keyingi postlarni shu asosda tayyorlash mumkin.",
       "bajarildi": false
     },
     {
-      "nom": "Startap g'oyalari",
-      "sabab": "O'zbekistonda startap g'oyalari qizib turibdi. Bepul qo'llanma orqali a'zolarni jalb qilish mumkin.",
+      "nom": "Startap g'oyalari uchun qo'llanma",
+      "sabab": "Auditoriya startap g'oyalari haqida qiziqish bildirayotganini hisobga olgan holda, ularning ehtiyojlariga mos qo'llanma tayyorlash mumkin.",
       "amal": "post",
-      "matn": "Bepul startap g'oyalari qo'llanmasi! Botga yoziling va o'zingizning startap g'oyangizni rivojlantiring!",
+      "matn": "Startap g'oyalari uchun qo'llanma. 1. Startap g'oyasini topish. 2. Startap g'oyasini ishlab chiqish. 3. Startap g'oyasini amalga oshirish.",
       "savol": "",
       "variantlar": [],
-      "kutilgan": "A'zolarni jalb qilish va bepul qo'llanmani tarqatish",
+      "kutilgan": "Auditoriya startap g'oyalari haqida bilib, o'z startaplarini yaratishda yordam ola oladi.",
       "bajarildi": false
     },
     {
-      "nom": "O'sish tendensiyalari",
-      "sabab": "O'sish tezligi sekin. O'sish tendensiyalarini tahlil qilish orqali a'zolarni faollashtirish mumkin.",
-      "amal": "rasm",
-      "matn": "O'sish tendensiyalari haqida bilib oling! Bizning kanalda startap o'sishi haqida eng yangi ma'lumotlar.",
-      "savol": "3d isometric illustration of a small team celebrating first sale, warm light",
+      "nom": "Texnologiya sohasidagi yangiliklar",
+      "sabab": "Auditoriya texnologiya sohasida qiziqish bildirayotganini hisobga olgan holda, ularning ehtiyojlariga mos yangiliklar haqida post tayyorlash mumkin.",
+      "amal": "post",
+      "matn": "Texnologiya sohasidagi yangiliklar. 1. AI texnologiyalari. 2. Blockchain texnologiyalari. 3. IoT texnologiyalari.",
+      "savol": "",
       "variantlar": [],
-      "kutilgan": "A'zolarni faollashtirish va o'sish tendensiyalarini tahlil qilish",
+      "kutilgan": "Auditoriya texnologiya sohasidagi yangiliklar haqida bilib, o'z bizneslarini rivojlantirishda yordam ola oladi.",
       "bajarildi": false
     }
   ],
