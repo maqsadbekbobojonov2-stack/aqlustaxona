@@ -1744,5 +1744,13 @@
     "tur": "stories",
     "slot": "ertalab",
     "day": 101
+  },
+  {
+    "date": "2026-12-01 21:19",
+    "topic": "O'zbekiston va Ozarbayjon startap-ekotizimlari birlashmoqda",
+    "title": "O'zbekiston va Ozarbayjon startaplari nima uchun birlashmoqda",
+    "message_id": 249,
+    "tur": "yangilik",
+    "slot": "kechqurun"
   }
 ]
