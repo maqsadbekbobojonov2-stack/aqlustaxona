@@ -1752,5 +1752,14 @@
     "message_id": 249,
     "tur": "yangilik",
     "slot": "kechqurun"
+  },
+  {
+    "date": "2026-12-02 19:45",
+    "topic": "Startap kursi · 51-dars · 📘 FIKR YIG'ISH TIZIMI",
+    "title": "📘 FIKR YIG'ISH TIZIMI",
+    "message_id": 250,
+    "tur": "kurs",
+    "slot": "kechqurun",
+    "dars": 51
   }
 ]
