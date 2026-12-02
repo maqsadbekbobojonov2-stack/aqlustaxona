@@ -1,14 +1,14 @@
 {
-  "sana": "2026-12-01",
-  "holat": "Kanal a'zolari: 18 ta\nKecha bilan farq: -1\nOxirgi hafta: -1 (kuniga o'rtacha -0.1)\nEng yaxshi kun: 2026-10-17 (+4)\nEng yomon kun: 2026-09-01 (-3)\nBotga yozilganlar: 4 ta",
-  "tahlil": "Kanal a'zolari soni kamayib bormoqda, shuning uchun faollashtirish choralarini ko'rish kerak. Auditoriya startap va biznes mavzulariga qiziqib turibdi.",
+  "sana": "2026-12-02",
+  "holat": "Kanal a'zolari: 18 ta\nKecha bilan farq: +0\nOxirgi hafta: -1 (kuniga o'rtacha -0.1)\nEng yaxshi kun: 2026-10-17 (+4)\nEng yomon kun: 2026-09-01 (-3)\nBotga yozilganlar: 4 ta",
+  "tahlil": "Kanalning o'sishi sekinlashgan, oxirgi hafta -1 ta a'zo, eng yaxshi kun +4 ta a'zo. Shu sababli, faollashtirish va o'sishni tezlashtirish uchun takliflar berilmoqda.",
   "takliflar": [
     {
-      "nom": "Startap bosqichlari so'rovnomasi",
-      "sabab": "Kanal a'zolari soni kamayib bormoqda, shuning uchun ularning startap bosqichlarini bilish va ularning manfaatlariga mos postlar chiqarish zarur. So'rovnoma faollashtirish vositasidir.",
+      "nom": "Startap bosqichlari",
+      "sabab": "Kanal a'zolari soni 18 ta, shuning uchun ularning startap bosqichlarini bilish kerak",
       "amal": "sorovnoma",
       "matn": "",
-      "savol": "Sizning startapingiz hozir qaysi bosqichda?",
+      "savol": "Startapingiz hozir qaysi bosqichda?",
       "variantlar": [
         "Hali faqat g'oya",
         "MVP qilyapman",
@@ -16,27 +16,27 @@
         "Sotuv bor, o'smoqchiman",
         "Hozircha kuzatyapman"
       ],
-      "kutilgan": "Auditoriya faollashadi va ularning manfaatlariga mos postlar chiqariladi.",
+      "kutilgan": "Kanal a'zolarining startap bosqichlarini bilish",
       "bajarildi": false
     },
     {
-      "nom": "Startap g'oyalari posti",
-      "sabab": "Auditoriya startap mavzulariga qiziqib turibdi, shuning uchun startap g'oyalari haqidagi postlar chiqarish zarur.",
+      "nom": "Bepul qo'llanma",
+      "sabab": "Oxirgi hafta -1 ta a'zo, shuning uchun bepul qo'llanma orqali yangi a'zolarni jalb qilish kerak",
       "amal": "post",
-      "matn": "Startap g'oyalari haqidagi post. Startap g'oyalari qanday ishlab chiqiladi, qanday amalga oshiriladi?",
+      "matn": "Bepul startap qo'llanmasi! Botga yozing va o'zingizning startap g'oyangizni amalga oshiring!",
       "savol": "",
       "variantlar": [],
-      "kutilgan": "Auditoriya startap g'oyalari haqidagi postlarni o'qib, faollashadi.",
+      "kutilgan": "Yangi a'zolar jalb qilinishi",
       "bajarildi": false
     },
     {
-      "nom": "Bepul startap qo'llanmasi",
-      "sabab": "Auditoriya startap mavzulariga qiziqib turibdi, shuning uchun bepul startap qo'llanmasi taklif qilish zarur.",
+      "nom": "Muvaffaqiyatli startaplar",
+      "sabab": "Kanal a'zolari soni 18 ta, shuning uchun ularni muvaffaqiyatli startaplar haqida ma'lumot bilan ta'minlash kerak",
       "amal": "post",
-      "matn": "Bepul startap qo'llanmasi. Startap asoslari, startap g'oyalari, startap amalga oshirish.",
+      "matn": "Muvaffaqiyatli startaplar! O'zbekistonda startap sohasida qanday muvaffaqiyatlarga erishish mumkin? Biz sizga 5 ta muvaffaqiyatli startap haqida ma'lumot beramiz.",
       "savol": "",
       "variantlar": [],
-      "kutilgan": "Auditoriya bepul startap qo'llanmasini yuklab oladi va faollashadi.",
+      "kutilgan": "Kanal a'zolarining startap g'oyalari haqida ma'lumot olishi",
       "bajarildi": false
     }
   ],
