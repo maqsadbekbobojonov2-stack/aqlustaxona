@@ -1779,5 +1779,13 @@
     "tur": "stories",
     "slot": "ertalab",
     "day": 103
+  },
+  {
+    "date": "2026-12-03 21:15",
+    "topic": "Har bir mahallada kamida bitta startap loyihasi amalga oshiriladi",
+    "title": "Sizga nima beradi",
+    "message_id": 253,
+    "tur": "yangilik",
+    "slot": "kechqurun"
   }
 ]
