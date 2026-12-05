@@ -1814,5 +1814,13 @@
     "tur": "stories",
     "slot": "ertalab",
     "day": 105
+  },
+  {
+    "date": "2026-12-05 20:18",
+    "topic": "Davlat xaridlariga sun'iy intellekt joriy etiladi va eng arzon narx mezonidan voz kechiladi",
+    "title": "Davlat xaridlarida eng arzon narx mezonidan voz kechiladi",
+    "message_id": 257,
+    "tur": "yangilik",
+    "slot": "kechqurun"
   }
 ]
