@@ -1,11 +1,11 @@
 {
-  "sana": "2026-12-08",
+  "sana": "2026-12-10",
   "holat": "Kanal a'zolari: 17 ta\nKecha bilan farq: +0\nOxirgi hafta: -1 (kuniga o'rtacha -0.1)\nEng yaxshi kun: 2026-10-17 (+4)\nEng yomon kun: 2026-09-01 (-3)\nBotga yozilganlar: 4 ta",
-  "tahlil": "Kanal a'zolari soni sekinlashgan, oxirgi hafta -1, eng yaxshi kun +4, eng yomon kun -3. Botga yozilganlar 4 ta, ularning 3 tasi bepul qo'llanma olgan. Shu sababdan, kanaldagi faollashtirish va jalb qilish choralariga ehtiyoj bor.",
+  "tahlil": "Kanal a'zolari soni 17 ta, o'sish sekinlashgan, oxirgi hafta -1, eng yaxshi kun +4. Shu sababli, faollashtirish va auditoriyani jalb qilish uchun takliflar kerak.",
   "takliflar": [
     {
-      "nom": "Qaysi bosqichdasiz",
-      "sabab": "Kanal a'zolari soni sekinlashgan, oxirgi hafta -1, shu sababdan so'rovnoma orqali ularning qiziqishlarini bilib, kelgusi postlarni ularning ehtiyojlariga moslashtirish kerak.",
+      "nom": "Startap bosqichlari",
+      "sabab": "Kanal a'zolari soni kamayib borayotgani sababli, ularning startap bosqichlarini bilish kerak. Shu ma'lumotdan foydalanib, ularning ehtiyojlariga mos postlar chiqarish mumkin.",
       "amal": "sorovnoma",
       "matn": "",
       "savol": "Startapingiz hozir qaysi bosqichda?",
@@ -16,27 +16,27 @@
         "Sotuv bor, o'smoqchiman",
         "Hozircha kuzatyapman"
       ],
-      "kutilgan": "Kanal a'zolari soni 10% ga o'sishi",
+      "kutilgan": "Auditoriya startap bosqichlari haqida ma'lumot beradi",
       "bajarildi": false
     },
     {
-      "nom": "Startap g'oyalari ro'yxati",
-      "sabab": "O'zbekistonda startap g'oyalari qizib turibdi, shu sababdan foydali ro'yxat posti chiqarish kerak.",
+      "nom": "Bepul qo'llanma",
+      "sabab": "Kanal a'zolari soni kam, shu sababli bepul qo'llanma orqali yangi a'zolarni jalb qilish kerak.",
       "amal": "post",
-      "matn": "Startap g'oyalari ro'yxati: \n1. Texnologiya sohasida innovatsion loyihalar \n2. E-commerce loyihalari \n3. Moliyaviy xizmatlar loyihalari \n4. Salomatlik va tibbiyot sohasida loyihalar \n5. Ta'lim sohasida loyihalar",
+      "matn": "Bepul startap qo'llanmasi! Botga yozilganlarga bepul startap qo'llanmasi taqdim etamiz. Qo'llanma startap asoslari, moliyaviy rejalashtirish, marketing strategiyalari haqida ma'lumot beradi.",
       "savol": "",
       "variantlar": [],
-      "kutilgan": "Kanal a'zolari soni 5% ga o'sishi",
+      "kutilgan": "Yangi a'zolar jalb qilinadi",
       "bajarildi": false
     },
     {
-      "nom": "Qaysi funktsiyani qo'shish kerak",
-      "sabab": "Startap kursi 52-darsida qaysi funktsiyani qo'shish kerak degan mavzu qizib turibdi, shu sababdan rasm orqali bu mavzuni jalb qilish kerak.",
+      "nom": "Startap g'oyalari",
+      "sabab": "Kanal a'zolari soni kamayib borayotgani sababli, ularning startap g'oyalari haqida ma'lumot berish kerak.",
       "amal": "rasm",
-      "matn": "Qaysi funktsiyani qo'shish kerak?",
+      "matn": "Startap g'oyalari! Sizning startap g'oyangiz nima? Biz sizning g'oyangizni amalga oshirishda yordam beramiz.",
       "savol": "3d isometric illustration of a small team celebrating first sale, warm light",
       "variantlar": [],
-      "kutilgan": "Kanal a'zolari soni 3% ga o'sishi",
+      "kutilgan": "Auditoriya startap g'oyalari haqida ma'lumot beradi",
       "bajarildi": false
     }
   ],
