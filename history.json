@@ -1893,5 +1893,13 @@
     "tur": "stories",
     "slot": "ertalab",
     "day": 110
+  },
+  {
+    "date": "2026-12-10 20:19",
+    "topic": "Tadbirkorlarga hokimlik ruxsatisiz bozor va savdo majmualari ochish imkoni berilmoqda",
+    "title": "Bozor va savdo majmualari ochish tartibi soddalashmoqda",
+    "message_id": 266,
+    "tur": "yangilik",
+    "slot": "kechqurun"
   }
 ]
