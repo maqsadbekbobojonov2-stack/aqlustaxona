@@ -1946,5 +1946,13 @@
     "tur": "stories",
     "slot": "ertalab",
     "day": 114
+  },
+  {
+    "date": "2026-12-14 20:21",
+    "topic": "Nissan kompaniyasi yangi Skyline modelini sunʼiy intellekt yordamida ishlab chiqdi",
+    "title": "Nissan yangi avtomobil dizaynini AI bilan yaratdi",
+    "message_id": 273,
+    "tur": "yangilik",
+    "slot": "kechqurun"
   }
 ]
