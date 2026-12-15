@@ -1,11 +1,11 @@
 {
-  "sana": "2026-12-14",
+  "sana": "2026-12-15",
   "holat": "Kanal a'zolari: 17 ta\nKecha bilan farq: +0\nOxirgi hafta: -1 (kuniga o'rtacha -0.1)\nEng yaxshi kun: 2026-10-17 (+4)\nEng yomon kun: 2026-09-01 (-3)\nBotga yozilganlar: 4 ta",
-  "tahlil": "Kanal a'zolari soni sekinlashib, kuniga o'rtacha +0 ga tushdi. Shu sababli, faollashtirish va o'sishni rag'batlantirishga qaratilgan takliflar kerak. Auditoriya hamon kichik, shuning uchun ular bilan aloqani mustahkamlash va ularning qiziqishlarini bilish muhim.",
+  "tahlil": "Kanal o'sishi sekinlashgan, shuning uchun faollashtirish vositalaridan foydalanish kerak. Auditoriya startap, biznes va texnologiya mavzulariga qiziqish bildirayotganligi aniqlandi.",
   "takliflar": [
     {
-      "nom": "Qaysi bosqichdasiz",
-      "sabab": "Kanal a'zolari soni sekinlashib, kuniga o'rtacha +0 ga tushdi. So'rovnoma orqali ularning startap bosqichlarini bilib, kelgusi postlarni shu bosqichlarga moslashtirish mumkin.",
+      "nom": "Startap bosqichi",
+      "sabab": "Kanal a'zolari soni 17 ta, o'sish sekinlashgan, shuning uchun a'zolarning startap bosqichlarini bilib, ularning ehtiyojlariga mos ravishda kontent tayyorlash kerak.",
       "amal": "sorovnoma",
       "matn": "",
       "savol": "Startapingiz hozir qaysi bosqichda?",
@@ -16,27 +16,27 @@
         "Sotuv bor, o'smoqchiman",
         "Hozircha kuzatyapman"
       ],
-      "kutilgan": "Auditoriya startap bosqichlari haqida ma'lumot beradi, shu asosda kelgusi postlar tayyorlanadi.",
+      "kutilgan": "A'zolarning startap bosqichlarini bilib, ularning ehtiyojlariga mos ravishda kontent tayyorlash",
       "bajarildi": false
     },
     {
-      "nom": "Startap g'oyalari uchun qo'llanma",
-      "sabab": "Auditoriya startap g'oyalari haqida qiziqib turibdi. BEPUL PDF qo'llanma e'lon qilish orqali ularni jalb qilish va ular bilan aloqani mustahkamlash mumkin.",
+      "nom": "Startap g'oyalari",
+      "sabab": "O'zbekistonda startap g'oyalari qizib turibdi, shuning uchun a'zolarga startap g'oyalari haqida kontent tayyorlash kerak.",
       "amal": "post",
-      "matn": "BEPUL Startap g'oyalari uchun qo'llanma! Botga yozilganlarga maxsus sovg'a. Qo'llanma startap g'oyalari haqida qisqa ma'lumot beradi. Yoziling va o'zingizning startap g'oyangizni ishlab chiqing!",
+      "matn": "Startap g'oyalari haqida siz bilasizmi? Biz sizga startap g'oyalari haqida kontent tayyorlaymiz. #startap #biznes",
       "savol": "",
       "variantlar": [],
-      "kutilgan": "Auditoriya startap g'oyalari haqida qiziqib, botga yoziladi va qo'llanmani oladi.",
+      "kutilgan": "A'zolarning startap g'oyalari haqida bilishlarini oshirish",
       "bajarildi": false
     },
     {
-      "nom": "Kelgusi postlar jadvali",
-      "sabab": "Auditoriya startap bosqichlari haqida ma'lumot beradi. Kelgusi postlar jadvalini e'lon qilish orqali ularni jalb qilish va ular bilan aloqani mustahkamlash mumkin.",
-      "amal": "jadval",
-      "matn": "Kelgusi postlar jadvali: \n- Dushanba: Startap g'oyalari \n- Seshanba: MVP qilish \n- Chorshanba: Birinchi mijoz bor \n- Payshanba: Sotuv bor, o'smoqchiman",
+      "nom": "Bepul qo'llanma",
+      "sabab": "Bepul qo'llanma tayyorlash orqali a'zolarni jalb qilish mumkin, shuning uchun bepul qo'llanma haqida kontent tayyorlash kerak.",
+      "amal": "post",
+      "matn": "Bepul startap qo'llanmasi! Biz sizga bepul startap qo'llanmasini taklif qilyapmiz. #startap #qo'llanma",
       "savol": "",
       "variantlar": [],
-      "kutilgan": "Auditoriya kelgusi postlar jadvali haqida ma'lumot oladi va shu asosda postlarni kuta boshlaydi.",
+      "kutilgan": "A'zolarning bepul qo'llanmani yuklab olishlarini oshirish",
       "bajarildi": false
     }
   ],
