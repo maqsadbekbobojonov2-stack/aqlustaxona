@@ -1,11 +1,11 @@
 {
-  "sana": "2026-12-17",
+  "sana": "2026-12-18",
   "holat": "Kanal a'zolari: 19 ta\nKecha bilan farq: +0\nOxirgi hafta: +2 (kuniga o'rtacha +0.3)\nEng yaxshi kun: 2026-10-17 (+4)\nEng yomon kun: 2026-09-01 (-3)\nBotga yozilganlar: 4 ta",
-  "tahlil": "Kanal a'zolari soni sekinlashgan, o'sish tezligi past. Shu sababli, faollashtirish va jalb qilish choralarini ko'rish kerak. Takliflar kanalning hozirgi holatiga asoslanib, auditoriyaning qiziqishini uyg'otish va ularni faollashtirishga qaratilgan.",
+  "tahlil": "Kanal a'zolari soni 19 ta, oxirgi hafta +2, eng yaxshi kun +4. O'sish sekinlashgan, shuning uchun faollashtirish vositalaridan foydalanish kerak. Auditoriya startap, biznes va texnologiya sohasida qizib turibdi.",
   "takliflar": [
     {
-      "nom": "Startap bosqichlari",
-      "sabab": "Kanal a'zolari soni sekinlashgan, o'sish tezligi past. So'rovnoma orqali ularning startap bosqichlarini bilib, keyingi postlarni shu bosqichlarga moslashtirish mumkin.",
+      "nom": "Startap bosqichi",
+      "sabab": "Kanal a'zolari soni 19 ta, o'sish sekinlashgan, shuning uchun startap bosqichini aniqlash kerak",
       "amal": "sorovnoma",
       "matn": "",
       "savol": "Startapingiz hozir qaysi bosqichda?",
@@ -16,27 +16,27 @@
         "Sotuv bor, o'smoqchiman",
         "Hozircha kuzatyapman"
       ],
-      "kutilgan": "Auditoriya faollashadi, startap bosqichlari bo'yicha statistika to'plab, keyingi postlarni shu bosqichlarga moslashtirish imkoniyati paydo bo'ladi.",
-      "bajarildi": false
-    },
-    {
-      "nom": "Bepul qo'llanma",
-      "sabab": "Auditoriya startap va biznes haqida qiziqib, bepul qo'llanma e'loni orqali ularni jalb qilish mumkin.",
-      "amal": "post",
-      "matn": "Bepul startap qo'llanmasi! Botga yoziling va startapingizni qanday rivojlantirish haqida bilib oling.",
-      "savol": "",
-      "variantlar": [],
-      "kutilgan": "Auditoriya soni o'sadi, bepul qo'llanma orqali ularni jalb qilish mumkin.",
+      "kutilgan": "Auditoriya startap bosqichini aniqlash orqali, ularning qiziqishlarini bilib, mos postlar chiqarish imkoniyati paydo bo'ladi",
       "bajarildi": false
     },
     {
       "nom": "Startap g'oyalari",
-      "sabab": "Auditoriya startap g'oyalari haqida qiziqib, ularni jalb qilish mumkin.",
-      "amal": "rasm",
-      "matn": "Startap g'oyalari uchun 5 ta eng yaxshi maslahat!",
-      "savol": "5 entrepreneurs celebrating their first sale",
+      "sabab": "O'zbekistonda startap g'oyalari qizib turibdi, shuning uchun startap g'oyalari haqida post chiqarish kerak",
+      "amal": "post",
+      "matn": "Startap g'oyalari uchun 5 ta eng foydali manba: <b>Crunchbase</b>, <b>Startup Grind</b>, <b>Entrepreneur</b>, <b>Forbes</b> va <b>TechCrunch</b>. Ushbu manbalar orqali startap g'oyalari haqida ma'lumot olishingiz mumkin.",
+      "savol": "",
       "variantlar": [],
-      "kutilgan": "Auditoriya faollashadi, startap g'oyalari haqida qiziqish uyg'otiladi.",
+      "kutilgan": "Auditoriya startap g'oyalari haqida ma'lumot olishib, o'z startaplarini yaratishga ilhomlanadi",
+      "bajarildi": false
+    },
+    {
+      "nom": "Biznes uchun foydali vositalar",
+      "sabab": "Auditoriya startap, biznes va texnologiya sohasida qizib turibdi, shuning uchun biznes uchun foydali vositalar haqida post chiqarish kerak",
+      "amal": "rasm",
+      "matn": "Biznes uchun foydali vositalar: <b>Asana</b>, <b>Trello</b>, <b>Slack</b> va <b>Google Drive</b>. Ushbu vositalar orqali biznesingizni tashkil qilishingiz mumkin.",
+      "savol": "3d isometric illustration of a small team celebrating first sale, warm light",
+      "variantlar": [],
+      "kutilgan": "Auditoriya biznes uchun foydali vositalar haqida ma'lumot olishib, o'z bizneslarini tashkil qilishda foydalanadi",
       "bajarildi": false
     }
   ],
