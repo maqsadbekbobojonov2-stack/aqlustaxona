@@ -1,11 +1,11 @@
 {
-  "sana": "2026-12-19",
+  "sana": "2026-12-20",
   "holat": "Kanal a'zolari: 19 ta\nKecha bilan farq: +0\nOxirgi hafta: +2 (kuniga o'rtacha +0.3)\nEng yaxshi kun: 2026-10-17 (+4)\nEng yomon kun: 2026-09-01 (-3)\nBotga yozilganlar: 4 ta",
-  "tahlil": "Kanalning o'sishi sekinlashgan, shuning uchun faollashtirish vositalaridan foydalanish kerak. Auditoriya soni 19 ta, o'sish tezligi 0,3 kuniga, eng yaxshi kun 2026-10-17 (+4) bo'lgan.",
+  "tahlil": "Kanal a'zolari soni sekin o'sib bormoqda, o'sish tezligi pasayib bormoqda. Shu sababdan, faollashtirish va jalb qilish choralarini ko'rish kerak. Auditoriya hamon kichik, shuning uchun ular bilan aloqani mustahkamlash va ularning qiziqishlarini bilish muhim.",
   "takliflar": [
     {
-      "nom": "Startap bosqichlari",
-      "sabab": "Kanal a'zolari soni 19 ta, o'sish tezligi 0,3 kuniga, shuning uchun startap bosqichlari haqidagi so'rovnoma faollashtirish vositasiga aylanishi mumkin.",
+      "nom": "Qaysi bosqichdasiz",
+      "sabab": "Kanal a'zolari soni kamayib bormoqda, shuning uchun ularning qiziqishlarini bilish va ular bilan aloqani mustahkamlash kerak. So'rovnoma orqali ularning startap bosqichlarini bilib, keyingi postlarni shu bosqichlarga moslashtirish mumkin.",
       "amal": "sorovnoma",
       "matn": "",
       "savol": "Startapingiz hozir qaysi bosqichda?",
@@ -16,27 +16,27 @@
         "Sotuv bor, o'smoqchiman",
         "Hozircha kuzatyapman"
       ],
-      "kutilgan": "Kanal a'zolarining faolligi ortishi",
+      "kutilgan": "Auditoriya bilan aloqani mustahkamlash va ularning qiziqishlarini bilish",
       "bajarildi": false
     },
     {
       "nom": "Startap g'oyalari",
-      "sabab": "O'zbekistonda startap g'oyalari qizib turibdi, shuning uchun startap g'oyalari haqidagi post faollashtirish vositasiga aylanishi mumkin.",
+      "sabab": "O'zbekistonda startap g'oyalari qizib turibdi, shuning uchun startap g'oyalari haqida post chiqarish kerak. Bu post orqali auditoriya bilan aloqani mustahkamlash va ularning qiziqishlarini bilish mumkin.",
       "amal": "post",
-      "matn": "Startap g'oyalari haqidagi post: Startap g'oyalarini ishlab chiqish uchun 5 ta savol. Startap g'oyalarini ishlab chiqish uchun 5 ta savol: 1. Qaysi muammoni hal qilasiz? 2. Qaysi auditoriyaga mo'ljallangan? 3. Qanday foyda keltirasiz? 4. Qanday daromad keltirasiz? 5. Qanday raqobatga chidamli?",
+      "matn": "Startap g'oyalari haqida qanday fikrda siz? Bizning kanalda startap g'oyalari haqida postlar chiqariladi. Sizning startap g'oyangiz nima?",
       "savol": "",
       "variantlar": [],
-      "kutilgan": "Kanal a'zolarining faolligi ortishi",
+      "kutilgan": "Auditoriya bilan aloqani mustahkamlash va ularning qiziqishlarini bilish",
       "bajarildi": false
     },
     {
       "nom": "Rasm chizish",
-      "sabab": "Kanal a'zolari soni 19 ta, o'sish tezligi 0,3 kuniga, shuning uchun rasm chizish faollashtirish vositasiga aylanishi mumkin.",
+      "sabab": "Rasmlar auditoriyani jalb qilishda muhim rol o'ynaydi, shuning uchun kanalga rasmlar chiqarish kerak. Bu rasmlar orqali auditoriya bilan aloqani mustahkamlash va ularning qiziqishlarini bilish mumkin.",
       "amal": "rasm",
-      "matn": "Startap g'oyalari haqidagi rasm: 3d isometric illustration of a small team celebrating first sale, warm light",
+      "matn": "Startap g'oyalari haqida rasm",
       "savol": "3d isometric illustration of a small team celebrating first sale, warm light",
       "variantlar": [],
-      "kutilgan": "Kanal a'zolarining faolligi ortishi",
+      "kutilgan": "Auditoriya bilan aloqani mustahkamlash va ularning qiziqishlarini bilish",
       "bajarildi": false
     }
   ],
