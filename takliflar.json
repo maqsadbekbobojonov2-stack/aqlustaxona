@@ -1,14 +1,14 @@
 {
-  "sana": "2026-12-22",
-  "holat": "Kanal a'zolari: 19 ta\nKecha bilan farq: +0\nOxirgi hafta: +2 (kuniga o'rtacha +0.3)\nEng yaxshi kun: 2026-10-17 (+4)\nEng yomon kun: 2026-09-01 (-3)\nBotga yozilganlar: 4 ta",
-  "tahlil": "Kanalning o'sishi sekinlashgan, oxirgi hafta +2 a'zo qo'shgan. Eng yaxshi kun +4 a'zo qo'shgan, eng yomon kun -3 a'zo yo'qotgan. Shu sababdan, faollashtirish va auditoriyani jalb qilishga qaratilgan takliflar kerak.",
+  "sana": "2026-12-23",
+  "holat": "Kanal a'zolari: 19 ta\nKecha bilan farq: +0\nOxirgi hafta: +0 (kuniga o'rtacha +0.0)\nEng yaxshi kun: 2026-10-17 (+4)\nEng yomon kun: 2026-09-01 (-3)\nBotga yozilganlar: 4 ta",
+  "tahlil": "Kanal o'sishi sekinlashgan, oxirgi hafta +0, kuniga o'rtacha +0.0. Shu sababdan, faollashtirish choralarini ko'rish kerak. Auditoriya soni kam, shuning uchun jalb qiluvchi kontent chiqarish zarur.",
   "takliflar": [
     {
       "nom": "Startap bosqichlari",
-      "sabab": "Kanal a'zolari soni kamayib borayotgan, shu sababdan ularning startap bosqichlarini bilish kerak",
+      "sabab": "Kanal a'zolari soni kam, 22 a'zoda kuniga o'rtacha +1, shuning uchun so'rovnoma orqali ularning startap bosqichlarini bilib, kontentni shu bosqichlarga moslashtirish zarur.",
       "amal": "sorovnoma",
       "matn": "",
-      "savol": "Sizning startapingiz qaysi bosqichda?",
+      "savol": "Startapingiz hozir qaysi bosqichda?",
       "variantlar": [
         "Hali faqat g'oya",
         "MVP qilyapman",
@@ -16,27 +16,27 @@
         "Sotuv bor, o'smoqchiman",
         "Hozircha kuzatyapman"
       ],
-      "kutilgan": "A'zolar startap bosqichlarini bilish orqali ularning manfaatlariga mos postlar tayyorlash mumkin",
-      "bajarildi": false
-    },
-    {
-      "nom": "Texnologiya tendensiyalari",
-      "sabab": "O'zbekistonda texnologiya sohasida qizib turibdigan mavzularni bilish kerak",
-      "amal": "post",
-      "matn": "O'zbekistonda hozirgi kunda texnologiya sohasida qizib turibdigan mavzular: sun'iy intellekt, blokcheyn, kibersport. Ushbu mavzularda postlar tayyorlash orqali auditoriya jalb qilish mumkin",
-      "savol": "",
-      "variantlar": [],
-      "kutilgan": "Texnologiya sohasida qizib turibdigan mavzular haqida postlar tayyorlash orqali auditoriya jalb qilish mumkin",
+      "kutilgan": "Kanal a'zolarining startap bosqichlari haqida ma'lumot olish",
       "bajarildi": false
     },
     {
       "nom": "Bepul qo'llanma",
-      "sabab": "Bepul qo'llanma orqali odamlarni jalb qilish mumkin",
+      "sabab": "Auditoriya soni kam, shuning uchun bepul qo'llanma orqali odamlarni jalb qilish zarur.",
       "amal": "post",
-      "matn": "Bepul qo'llanma: \"Startap asoslari\". Bu qo'llanma orqali siz startap asoslarini o'rganishingiz mumkin. Qo'llanmani olish uchun botga yozing",
+      "matn": "Bepul startap qo'llanmasi! Botga yozilganlarga bepul startap qo'llanmasi taqdim etamiz. Qo'llanma startap asoslari, mijoz jalb qilish, sotuv va boshqa masalalarga bag'ishlangan.",
       "savol": "",
       "variantlar": [],
-      "kutilgan": "Bepul qo'llanma orqali odamlarni jalb qilish mumkin",
+      "kutilgan": "Bepul qo'llanma orqali yangi a'zolar jalb qilinishi",
+      "bajarildi": false
+    },
+    {
+      "nom": "Reklama",
+      "sabab": "Kanal o'sishi sekinlashgan, shuning uchun reklama orqali yangi a'zolar jalb qilish zarur.",
+      "amal": "qolda",
+      "matn": "Admin bilan kelishib, kanalni reklama qilish zarur.",
+      "savol": "",
+      "variantlar": [],
+      "kutilgan": "Reklama orqali yangi a'zolar jalb qilinishi",
       "bajarildi": false
     }
   ],
