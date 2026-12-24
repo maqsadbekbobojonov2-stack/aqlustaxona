@@ -1,11 +1,11 @@
 {
-  "sana": "2026-12-23",
-  "holat": "Kanal a'zolari: 19 ta\nKecha bilan farq: +0\nOxirgi hafta: +0 (kuniga o'rtacha +0.0)\nEng yaxshi kun: 2026-10-17 (+4)\nEng yomon kun: 2026-09-01 (-3)\nBotga yozilganlar: 4 ta",
-  "tahlil": "Kanal o'sishi sekinlashgan, oxirgi hafta +0, kuniga o'rtacha +0.0. Shu sababdan, faollashtirish choralarini ko'rish kerak. Auditoriya soni kam, shuning uchun jalb qiluvchi kontent chiqarish zarur.",
+  "sana": "2026-12-24",
+  "holat": "Kanal a'zolari: 23 ta\nKecha bilan farq: +4\nOxirgi hafta: +4 (kuniga o'rtacha +0.6)\nEng yaxshi kun: 2026-10-17 (+4)\nEng yomon kun: 2026-09-01 (-3)\nBotga yozilganlar: 4 ta",
+  "tahlil": "Kanal a'zolari soni 23 ta, kuniga o'rtacha +0.6, eng yaxshi kun +4, eng yomon kun -3. O'sish sekinlashgan. Shu sababdan, faollashtirish va jalb qilishga qaratilgan takliflar kerak.",
   "takliflar": [
     {
-      "nom": "Startap bosqichlari",
-      "sabab": "Kanal a'zolari soni kam, 22 a'zoda kuniga o'rtacha +1, shuning uchun so'rovnoma orqali ularning startap bosqichlarini bilib, kontentni shu bosqichlarga moslashtirish zarur.",
+      "nom": "Startap bosqichi",
+      "sabab": "Kanal a'zolari soni 23 ta, o'sish sekinlashgan. So'rovnoma orqali ularning startap bosqichini bilib, keyingi postlarni shu bosqichga moslashtirish mumkin.",
       "amal": "sorovnoma",
       "matn": "",
       "savol": "Startapingiz hozir qaysi bosqichda?",
@@ -16,27 +16,27 @@
         "Sotuv bor, o'smoqchiman",
         "Hozircha kuzatyapman"
       ],
-      "kutilgan": "Kanal a'zolarining startap bosqichlari haqida ma'lumot olish",
+      "kutilgan": "Kanal a'zolari soni 30% ga o'sishi",
       "bajarildi": false
     },
     {
       "nom": "Bepul qo'llanma",
-      "sabab": "Auditoriya soni kam, shuning uchun bepul qo'llanma orqali odamlarni jalb qilish zarur.",
+      "sabab": "Kanal a'zolari soni 23 ta, o'sish sekinlashgan. Bepul qo'llanma orqali odamlarni jalb qilish mumkin.",
       "amal": "post",
-      "matn": "Bepul startap qo'llanmasi! Botga yozilganlarga bepul startap qo'llanmasi taqdim etamiz. Qo'llanma startap asoslari, mijoz jalb qilish, sotuv va boshqa masalalarga bag'ishlangan.",
+      "matn": "Bepul startap qo'llanmasi! Botga yoziling va o'zingizning startap g'oyangizni ishlab chiqing!",
       "savol": "",
       "variantlar": [],
-      "kutilgan": "Bepul qo'llanma orqali yangi a'zolar jalb qilinishi",
+      "kutilgan": "Kanal a'zolari soni 20% ga o'sishi",
       "bajarildi": false
     },
     {
-      "nom": "Reklama",
-      "sabab": "Kanal o'sishi sekinlashgan, shuning uchun reklama orqali yangi a'zolar jalb qilish zarur.",
-      "amal": "qolda",
-      "matn": "Admin bilan kelishib, kanalni reklama qilish zarur.",
-      "savol": "",
+      "nom": "Rasm bilan post",
+      "sabab": "Kanal a'zolari soni 23 ta, o'sish sekinlashgan. Rasm bilan post orqali odamlarni jalb qilish mumkin.",
+      "amal": "rasm",
+      "matn": "Startap g'oyalari! Qaysi bosqichdasiz?",
+      "savol": "3d isometric illustration of a small team celebrating first sale, warm light",
       "variantlar": [],
-      "kutilgan": "Reklama orqali yangi a'zolar jalb qilinishi",
+      "kutilgan": "Kanal a'zolari soni 15% ga o'sishi",
       "bajarildi": false
     }
   ],
