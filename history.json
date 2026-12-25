@@ -2130,5 +2130,13 @@
     "tur": "stories",
     "slot": "ertalab",
     "day": 125
+  },
+  {
+    "date": "2026-12-25 20:17",
+    "topic": "Yandex Lavka Toshkentda robotlar orqali yetkazib berishni boshladi",
+    "title": "Yandex Lavka robotlar orqali yetkazib berishni boshladi",
+    "message_id": 299,
+    "tur": "yangilik",
+    "slot": "kechqurun"
   }
 ]
