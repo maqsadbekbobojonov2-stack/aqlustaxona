@@ -1,11 +1,11 @@
 {
-  "sana": "2026-12-25",
-  "holat": "Kanal a'zolari: 27 ta\nKecha bilan farq: +4\nOxirgi hafta: +8 (kuniga o'rtacha +1.1)\nEng yaxshi kun: 2026-10-17 (+4)\nEng yomon kun: 2026-09-01 (-3)\nBotga yozilganlar: 5 ta",
-  "tahlil": "Kanal a'zolari soni 27 ta, o'sish tezligi sekinlashgan. Shu sababli, faollashtirish vositalaridan foydalanish zarur.",
+  "sana": "2026-12-26",
+  "holat": "Kanal a'zolari: 26 ta\nKecha bilan farq: -1\nOxirgi hafta: +7 (kuniga o'rtacha +1.0)\nEng yaxshi kun: 2026-10-17 (+4)\nEng yomon kun: 2026-09-01 (-3)\nBotga yozilganlar: 5 ta",
+  "tahlil": "Kanal a'zolari soni 26 ta, o'sish sekinlashgan. Oxirgi hafta +7, lekin kecha bilan farq -1. Shu sababli, faollashtirish vositalarini qo'llash kerak.",
   "takliflar": [
     {
-      "nom": "Startap bosqichlari so'rovnomasi",
-      "sabab": "Kanal a'zolari soni 27 ta, o'sish tezligi sekinlashgan. So'rovnoma orqali a'zolarning startap bosqichlarini bilib, kelgusi postlarni ularning ehtiyojlariga moslashtirish mumkin.",
+      "nom": "Startap bosqichlari",
+      "sabab": "Kanal a'zolari soni 26 ta, o'sish sekinlashgan. So'rovnoma orqali ularning startap bosqichlarini bilib, kelgusi postlarni ular uchun qiziqarli qilish mumkin.",
       "amal": "sorovnoma",
       "matn": "",
       "savol": "Startapingiz hozir qaysi bosqichda?",
@@ -16,27 +16,27 @@
         "Sotuv bor, o'smoqchiman",
         "Hozircha kuzatyapman"
       ],
-      "kutilgan": "A'zolarning startap bosqichlarini bilib, kelgusi postlarni ularning ehtiyojlariga moslashtirish",
+      "kutilgan": "Kanal a'zolari soni ortishi",
       "bajarildi": false
     },
     {
-      "nom": "Bepul startap qo'llanmasi",
-      "sabab": "Bepul qo'llanma orqali yangi a'zolarni jalb qilish mumkin. Qo'llanma startap asoslari, mijoz jalb qilish, MVP va boshqa muhim mavzularga bag'ishlanadi.",
+      "nom": "Startap g'oyalari",
+      "sabab": "O'zbekistonda startap g'oyalari qizib turibdi. Bepul qo'llanma e'loni orqali yangi a'zolarni jalb qilish mumkin.",
       "amal": "post",
-      "matn": "Bepul startap qo'llanmasi! Startap asoslari, mijoz jalb qilish, MVP va boshqa muhim mavzularga bag'ishlangan qo'llanmani botga yozib, bepul olishingiz mumkin!",
+      "matn": "Bepul startap g'oyalari qo'llanmasi! Botga yozilganlarga bepul yuboriladi.",
       "savol": "",
       "variantlar": [],
-      "kutilgan": "Yangi a'zolarni jalb qilish va ularni startap bilan tanishtirish",
+      "kutilgan": "Yangi a'zolarni jalb qilish",
       "bajarildi": false
     },
     {
-      "nom": "O'zbekistondagi startap tendensiyalari",
-      "sabab": "O'zbekistonda startap tendensiyalari haqida ma'lumotlar kam. Shu sababli, startap tendensiyalari haqida post chiqarish zarur.",
-      "amal": "post",
-      "matn": "O'zbekistonda startap tendensiyalari qanday? Startap sohasida nima yangi? Biz sizga startap tendensiyalari haqida ma'lumot beramiz!",
+      "nom": "Kanal rejalashtirishi",
+      "sabab": "Kanal a'zolari soni 26 ta, o'sish sekinlashgan. Rejalashtirilgan postlar vaqtini o'zgartirish orqali a'zolarni faollashtirish mumkin.",
+      "amal": "jadval",
+      "matn": "Kanal rejalashtirishi o'zgartirildi. Endi postlar kuniga 2 marta chiqadi.",
       "savol": "",
       "variantlar": [],
-      "kutilgan": "A'zolarning startap tendensiyalari haqida ma'lumot olishi va kanaldagi faolligini oshirish",
+      "kutilgan": "Kanal a'zolari soni ortishi",
       "bajarildi": false
     }
   ],
