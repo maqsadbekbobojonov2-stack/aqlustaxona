@@ -1,11 +1,11 @@
 {
-  "sana": "2026-12-27",
+  "sana": "2026-12-28",
   "holat": "Kanal a'zolari: 26 ta\nKecha bilan farq: +0\nOxirgi hafta: +7 (kuniga o'rtacha +1.0)\nEng yaxshi kun: 2026-10-17 (+4)\nEng yomon kun: 2026-09-01 (-3)\nBotga yozilganlar: 5 ta",
-  "tahlil": "Kanal a'zolari soni o'sishi sekinlashgan, shuning uchun faollashtirish vositalaridan foydalanish kerak. Auditoriya startap va biznes mavzulariga qiziqib turibdi.",
+  "tahlil": "Kanal a'zolari soni sekinlashib, kuniga o'rtacha +1.0 ga kamaydi. Oxirgi hafta +7 ga o'sdi, lekin bugun +0 ga teng. Shu sababli, faollashtirish choralarini ko'rib chiqish kerak.",
   "takliflar": [
     {
-      "nom": "Startap bosqichlari",
-      "sabab": "Kanal a'zolari soni o'sishi sekinlashgan, shuning uchun ularning startap bosqichlarini bilish kerak. 22 a'zoda kuniga o'rtacha +1 — bu juda kam.",
+      "nom": "Startap bosqichi so'rovnomasi",
+      "sabab": "Kanal a'zolari soni sekinlashib bormoqda, shuning uchun ularning startap bosqichini bilish kerak. So'rovnomaga javob bergan odam kanalda qolishi uchun sabab bo'ladi.",
       "amal": "sorovnoma",
       "matn": "",
       "savol": "Startapingiz hozir qaysi bosqichda?",
@@ -16,27 +16,27 @@
         "Sotuv bor, o'smoqchiman",
         "Hozircha kuzatyapman"
       ],
-      "kutilgan": "Auditoriya startap bosqichlarini bilib, kelgusi postlarni ularning ehtiyojlariga moslashtirish mumkin bo'ladi.",
+      "kutilgan": "Kanal a'zolarining startap bosqichini bilish imkoniyati",
       "bajarildi": false
     },
     {
-      "nom": "Startap g'oyalari",
-      "sabab": "O'zbekistonda startap g'oyalari qizib turibdi, shuning uchun auditoriyaga startap g'oyalari haqida post chiqarish kerak.",
+      "nom": "Startap g'oyalari ro'yxati",
+      "sabab": "O'zbekistonda startap g'oyalari qizib turibdi. Bunday post kanalga jalb qiluvchi bo'ladi.",
       "amal": "post",
-      "matn": "Startap g'oyalari haqida qaysi mavzular qizib turibdi? Quyidagi g'oyalardan qaysi biri sizga qiziqarli bo'lar edi?",
+      "matn": "Startap g'oyalari ro'yxati: \n1. Texnologiya sohasida yangi mahsulot ishlab chiqish \n2. E-commerce platformasi yaratish \n3. Mobil ilovalar ishlab chiqish",
       "savol": "",
       "variantlar": [],
-      "kutilgan": "Auditoriya startap g'oyalari haqida postni o'qib, kanalda qolishga majbur bo'lar edi.",
+      "kutilgan": "Kanal a'zolarining startap g'oyalari bilan tanishishi",
       "bajarildi": false
     },
     {
-      "nom": "Biznes qurish",
-      "sabab": "Auditoriya biznes qurish mavzusiga qiziqib turibdi, shuning uchun biznes qurish haqida rasm chiqarish kerak.",
-      "amal": "rasm",
-      "matn": "Biznes qurishning asosiy bosqichlari",
-      "savol": "3d isometric illustration of a small team celebrating first sale, warm light",
+      "nom": "Kanal a'zolari sonini oshirish",
+      "sabab": "Kanal a'zolari soni sekinlashib bormoqda. Bunday pin post kanalga jalb qiluvchi bo'ladi.",
+      "amal": "pin",
+      "matn": "Kanal a'zolari sonini oshirish uchun biz birgalikda ishlaymiz! Startap g'oyalari va biznesga oid maqolalar uchun kanalimizga obuna bo'ling!",
+      "savol": "",
       "variantlar": [],
-      "kutilgan": "Auditoriya biznes qurish haqida rasmni ko'rib, kanalda qolishga majbur bo'lar edi.",
+      "kutilgan": "Kanal a'zolari sonining oshishi",
       "bajarildi": false
     }
   ],
