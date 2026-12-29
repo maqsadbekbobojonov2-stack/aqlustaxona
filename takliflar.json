@@ -1,11 +1,11 @@
 {
-  "sana": "2026-12-28",
+  "sana": "2026-12-29",
   "holat": "Kanal a'zolari: 26 ta\nKecha bilan farq: +0\nOxirgi hafta: +7 (kuniga o'rtacha +1.0)\nEng yaxshi kun: 2026-10-17 (+4)\nEng yomon kun: 2026-09-01 (-3)\nBotga yozilganlar: 5 ta",
-  "tahlil": "Kanal a'zolari soni sekinlashib, kuniga o'rtacha +1.0 ga kamaydi. Oxirgi hafta +7 ga o'sdi, lekin bugun +0 ga teng. Shu sababli, faollashtirish choralarini ko'rib chiqish kerak.",
+  "tahlil": "Kanal a'zolari soni sekinlashib, +0 ga yetdi. Oxirgi hafta +7 ta yangi a'zo qo'shildi, biroq kuniga o'rtacha +1,0 ta yangi a'zo bilan o'sish sekin. Shu sababli, kanalni faollashtirish va yangi a'zolarni jalb qilish kerak.",
   "takliflar": [
     {
-      "nom": "Startap bosqichi so'rovnomasi",
-      "sabab": "Kanal a'zolari soni sekinlashib bormoqda, shuning uchun ularning startap bosqichini bilish kerak. So'rovnomaga javob bergan odam kanalda qolishi uchun sabab bo'ladi.",
+      "nom": "Qaysi bosqichdasiz",
+      "sabab": "Kanal a'zolari soni sekinlashib, +0 ga yetdi. So'rovnoma orqali a'zolarni faollashtirish va ularning startap bosqichlarini bilib, kelajakdagi postlarni ularning ehtiyojlariga moslashtirish mumkin.",
       "amal": "sorovnoma",
       "matn": "",
       "savol": "Startapingiz hozir qaysi bosqichda?",
@@ -16,27 +16,27 @@
         "Sotuv bor, o'smoqchiman",
         "Hozircha kuzatyapman"
       ],
-      "kutilgan": "Kanal a'zolarining startap bosqichini bilish imkoniyati",
+      "kutilgan": "A'zolarni faollashtirish va ularning startap bosqichlarini bilib, kelajakdagi postlarni ularning ehtiyojlariga moslashtirish.",
       "bajarildi": false
     },
     {
-      "nom": "Startap g'oyalari ro'yxati",
-      "sabab": "O'zbekistonda startap g'oyalari qizib turibdi. Bunday post kanalga jalb qiluvchi bo'ladi.",
+      "nom": "Bepul startap qo'llanmasi",
+      "sabab": "Botga yozilgan 5 ta a'zo bepul qo'llanma olgan. Bepul qo'llanma e'loni orqali yangi a'zolarni jalb qilish mumkin.",
       "amal": "post",
-      "matn": "Startap g'oyalari ro'yxati: \n1. Texnologiya sohasida yangi mahsulot ishlab chiqish \n2. E-commerce platformasi yaratish \n3. Mobil ilovalar ishlab chiqish",
+      "matn": "Bepul startap qo'llanmasi! Startap asoschilari uchun 10 ta eng foydali maslahat. Botga yoziling va qo'llanmani bepul oling!",
       "savol": "",
       "variantlar": [],
-      "kutilgan": "Kanal a'zolarining startap g'oyalari bilan tanishishi",
+      "kutilgan": "Yangi a'zolarni jalb qilish va bepul qo'llanmani tarqatish.",
       "bajarildi": false
     },
     {
-      "nom": "Kanal a'zolari sonini oshirish",
-      "sabab": "Kanal a'zolari soni sekinlashib bormoqda. Bunday pin post kanalga jalb qiluvchi bo'ladi.",
-      "amal": "pin",
-      "matn": "Kanal a'zolari sonini oshirish uchun biz birgalikda ishlaymiz! Startap g'oyalari va biznesga oid maqolalar uchun kanalimizga obuna bo'ling!",
+      "nom": "Startap g'oyalari",
+      "sabab": "O'zbekistonda startap g'oyalari qizib turibdi. Kanalga startap g'oyalari haqidagi post chiqarish orqali a'zolarni faollashtirish mumkin.",
+      "amal": "post",
+      "matn": "Startap g'oyalari! Sizning startap g'oyangiz nima? Biz bilan baham ko'ring va o'z g'oyangizni amalga oshiring!",
       "savol": "",
       "variantlar": [],
-      "kutilgan": "Kanal a'zolari sonining oshishi",
+      "kutilgan": "A'zolarni faollashtirish va startap g'oyalari haqidagi postlarni tarqatish.",
       "bajarildi": false
     }
   ],
