@@ -1,12 +1,6 @@
 {
   "kunlar": [
     {
-      "sana": "2026-08-27",
-      "azo": 21,
-      "bot_obuna": 4,
-      "post": 1
-    },
-    {
       "sana": "2026-08-28",
       "azo": 21,
       "bot_obuna": 4,
@@ -717,6 +711,12 @@
     {
       "sana": "2026-12-30",
       "azo": 26,
+      "bot_obuna": 5,
+      "post": 2
+    },
+    {
+      "sana": "2026-12-31",
+      "azo": 25,
       "bot_obuna": 5,
       "post": 2
     }
