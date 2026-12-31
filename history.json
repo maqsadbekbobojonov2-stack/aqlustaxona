@@ -2235,5 +2235,13 @@
     "tur": "stories",
     "slot": "ertalab",
     "day": 131
+  },
+  {
+    "date": "2026-12-31 20:19",
+    "topic": "O'zbekistonda muhim oziq-ovqatlar uchun nol bo'ji",
+    "title": "O'zbekistonda muhim oziq-ovqatlar uchun nol bo'ji",
+    "message_id": 311,
+    "tur": "yangilik",
+    "slot": "kechqurun"
   }
 ]
