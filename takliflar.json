@@ -1,11 +1,11 @@
 {
-  "sana": "2026-12-31",
-  "holat": "Kanal a'zolari: 25 ta\nKecha bilan farq: -1\nOxirgi hafta: +2 (kuniga o'rtacha +0.3)\nEng yaxshi kun: 2026-10-17 (+4)\nEng yomon kun: 2026-09-01 (-3)\nBotga yozilganlar: 5 ta",
-  "tahlil": "Kanal a'zolari soni sekinlashib, kuniga o'rtacha +0.3 ga kamaygan. Shuning uchun, faollashtirish va o'sishni tezlashtirish choralarini ko'rish kerak. Takliflar kanal a'zolarini jalb qilish, ularni faollashtirish va kanal mazmunini yanada qiziqarli qilishga qaratilgan.",
+  "sana": "2027-01-01",
+  "holat": "Kanal a'zolari: 25 ta\nKecha bilan farq: +0\nOxirgi hafta: -2 (kuniga o'rtacha -0.3)\nEng yaxshi kun: 2026-10-17 (+4)\nEng yomon kun: 2026-09-01 (-3)\nBotga yozilganlar: 5 ta",
+  "tahlil": "Kanal o'sishi sekinlashgan, oxirgi hafta -2 a'zo, eng yaxshi kun +4 a'zo, eng yomon kun -3 a'zo. Shu sababli, kanaldagi faollashuvni oshirish va yangi a'zolar jalb qilish zarur. Auditoriya startap, biznes va texnologiya mavzulariga qiziqish bildiradi.",
   "takliflar": [
     {
-      "nom": "Qaysi bosqichdasiz",
-      "sabab": "Kanal a'zolari soni sekinlashib, kuniga o'rtacha +0.3 ga kamaygan. So'rovnoma orqali ularning startap bosqichlarini bilib, keyingi postlarni shu bosqichlarga moslashtirish mumkin.",
+      "nom": "Startap bosqichi so'rovnomasi",
+      "sabab": "Kanal a'zolari soni kamayib bormoqda, so'rovnoma orqali ularning startap bosqichini bilib, kelajakdagi postlarni shu bosqichga moslashtirish mumkin.",
       "amal": "sorovnoma",
       "matn": "",
       "savol": "Startapingiz hozir qaysi bosqichda?",
@@ -16,27 +16,27 @@
         "Sotuv bor, o'smoqchiman",
         "Hozircha kuzatyapman"
       ],
-      "kutilgan": "Kanal a'zolarini faollashtirish va ularning startap bosqichlarini bilish",
+      "kutilgan": "So'rovnomaga javob bergan a'zolar soni ortadi, ularning startap bosqichi haqidagi ma'lumotlar to'planadi",
       "bajarildi": false
     },
     {
-      "nom": "Startap g'oyalari ro'yxati",
-      "sabab": "O'zbekistonda startap g'oyalari qizib turibdi. Shu mavzuda post chiqarish orqali kanal a'zolarini jalb qilish mumkin.",
+      "nom": "Bepul startap qo'llanma",
+      "sabab": "Auditoriya startap mavzusiga qiziqish bildiradi, bepul qo'llanma orqali yangi a'zolar jalb qilinishi mumkin.",
       "amal": "post",
-      "matn": "Startap g'oyalari ro'yxati:\n1. E-commerce platforma\n2. Mobil ilovalar\n3. Bulut hisoblash...",
+      "matn": "Bepul startap qo'llanma! Startapingizni qanday yo'lga qo'yish haqida bilib oling. Botga yozilganlarga bepul qo'llanma jo'natiladi.",
       "savol": "",
       "variantlar": [],
-      "kutilgan": "Kanal a'zolarini jalb qilish va ularning startap g'oyalari bilan tanishtirish",
+      "kutilgan": "Yangi a'zolar jalb qilinadi, bepul qo'llanma orqali startap mavzusiga qiziqish bildiradiganlar aniqlanadi",
       "bajarildi": false
     },
     {
-      "nom": "Qo'llanma e'loni",
-      "sabab": "Kanal a'zolari soni sekinlashib, kuniga o'rtacha +0.3 ga kamaygan. Bepul qo'llanma e'loni orqali ularni jalb qilish mumkin.",
+      "nom": "O'zbekistonda startap tendensiyalari",
+      "sabab": "O'zbekistonda startap mavzusiga qiziqish bor, shu sababli, o'zbekistondagi startap tendensiyalari haqida post chiqarish zarur.",
       "amal": "post",
-      "matn": "Bepul startap qo'llanmasi!\nStartap asoslarini o'rganish uchun bizning bepul qo'llanmamizni yuklab oling.",
+      "matn": "O'zbekistonda startap tendensiyalari: <b>startap</b> g'oyalari, <b>texnologiya</b> yangiliklari, <b>biznes</b> strategiyalari. Bular haqida bilib oling!",
       "savol": "",
       "variantlar": [],
-      "kutilgan": "Kanal a'zolarini jalb qilish va ularni bepul qo'llanma bilan tanishtirish",
+      "kutilgan": "Kanal a'zolari soni ortadi, o'zbekistondagi startap tendensiyalari haqida ma'lumotlar to'planadi",
       "bajarildi": false
     }
   ],
