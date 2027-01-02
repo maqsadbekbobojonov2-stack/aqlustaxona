@@ -1,5 +1,5 @@
 {
- "last_sent": 132,
+ "last_sent": 133,
  "kurs_oxirgi": 64,
  "oxirgi_kechki": "kurs",
  "sent": [
@@ -662,6 +662,11 @@
    "day": 132,
    "date": "2027-01-01 11:27",
    "message_id": 312
+  },
+  {
+   "day": 133,
+   "date": "2027-01-02 09:07",
+   "message_id": 314
   }
  ]
 }
